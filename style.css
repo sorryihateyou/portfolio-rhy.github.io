@@ -1,0 +1,279 @@
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  scroll-behavior: smooth;
+
+  /* Fondo grande */
+  background: url("Images/IMG-Portfolio-Website.png") no-repeat center top fixed;
+  background-size: 1920px 5400px; /* Mantiene escala exacta */
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff9800;
+}
+
+/* Secciones */
+section {
+  height: 100vh; /* Ocupa una pantalla completa */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.relative-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.Text-Portfolio-center {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* justo al centro */
+  max-width: 50%;
+  z-index: 1;
+}
+
+.profile-picture-side {
+  position: absolute;
+  bottom: 5%;
+  left: 10%;
+  max-width: 30%;
+  z-index: 0;
+}
+
+.Text-Diego-Del-Razo-side {
+  position: absolute;
+  bottom: 5%;
+  right: 10%;
+  max-width: 25%;
+  z-index: 3;
+}
+
+.Logo-RHY-top {
+  position: absolute;
+    top: 5%;
+    left: 50%;
+  max-width: 5%;
+  z-index: 2;
+}
+
+/* Personal Information */
+.About-side{
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    max-width: 45%;
+    z-index: 0;
+    transition: transform 0.3s ease;
+}
+
+.About-side:hover {
+    transform: scale(1.05);
+}
+
+.Text-Personal-information-side{
+    position: absolute;
+    top: 8%;
+    left: 10%;
+    max-width: 20%;
+    z-index: 0;
+    transition: transform 0.3s ease;
+
+}
+.Profile-Picture-side{
+    position: absolute;
+    bottom: 15%;
+    left: 15%;
+    max-width: 25%;
+    z-index: 1;
+    transition: transform 0.3s ease;
+    transform: rotate(5deg);
+
+}
+
+/* Personal Schedule */
+.Personal-Schedule-top{
+    position: absolute;
+    bottom: 5%;
+    left: 15%;
+    max-width: 4%;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+/* CV Section */
+
+.Text-CV{
+    position: absolute;
+    top: 8%;
+    right: 10%;
+    max-width: 20%;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+.img-CV{
+    position: absolute;
+    bottom: -30%;
+    max-width: 130%;
+    max-height: 130%;
+    z-index: 0;
+    transition: transform 0.3s ease;
+}
+
+.img-CV:hover {
+    transform: scale(1.05);
+}
+/* Imagen centrada en schedule*/
+.center-img {
+  max-width: 100%;
+  max-height: 100%;
+  transition: transform 0.3s ease;
+  z-index: 0;
+}
+
+/* Efecto al pasar el mouse */
+.center-img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Information */
+.contact-info {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    max-width: 20%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 1;
+}
+
+.contact-container {
+    bottom: 50%;
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 800px;
+    color: white;
+    margin-top: 20%;
+    margin-left: 0%;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.contact-list a {
+  color: hsl(284, 87%, 69%);
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+
+/* Responsivo */
+/* Responsivo manteniendo posición absoluta y z-index */
+
+/* Desktop grande (>1200px) - mantienes tu CSS actual */
+
+/* Medium Screens (≤1200px) */
+@media (max-width: 1200px) {
+  .Text-Portfolio-center { max-width: 60%; font-size: 2.2vw; }
+  .profile-picture-side { left: 8%; max-width: 25%; }
+  .Text-Diego-Del-Razo-side { right: 8%; max-width: 20%; }
+  .Logo-RHY-top { top: 4%; max-width: 4.5%; }
+  .About-side { right: 8%; max-width: 40%; }
+  .Text-Personal-information-side { left: 8%; max-width: 18%; }
+  .Profile-Picture-side { left: 12%; max-width: 20%; }
+  .Personal-Schedule-top { left: 12%; max-width: 3.5%; }
+  .Text-CV { right: 8%; max-width: 18%; }
+  .img-CV { max-width: 110%; max-height: 110%; }
+  .contact-info { max-width: 25%; }
+  .center-img { max-width: 70%; }
+  .navbar a { font-size: 16px; }
+}
+
+/* Tablets (≤768px) */
+@media (max-width: 768px) {
+  .Text-Portfolio-center { max-width: 75%; font-size: 3vw; top: 38%; }
+  .profile-picture-side { left: 5%; max-width: 35%; bottom: 3%; }
+  .Text-Diego-Del-Razo-side { right: 5%; max-width: 30%; bottom: 3%; }
+  .Logo-RHY-top { top: 3%; max-width: 4%; }
+  .About-side { right: 5%; max-width: 45%; bottom: 5%; }
+  .Text-Personal-information-side { left: 5%; max-width: 25%; top: 6%; }
+  .Profile-Picture-side { left: 10%; max-width: 25%; bottom: 12%; }
+  .Personal-Schedule-top { left: 10%; max-width: 4%; bottom: 5%; }
+  .Text-CV { right: 5%; max-width: 25%; top: 6%; }
+  .img-CV { max-width: 120%; max-height: 120%; bottom: -25%; }
+  .contact-info { max-width: 40%; top: 35%; }
+  .center-img { max-width: 80%; }
+  .navbar a { font-size: 14px; }
+}
+
+/* Móviles (≤480px) */
+@media (max-width: 480px) {
+  .Text-Portfolio-center { max-width: 90%; font-size: 4vw; top: 35%; }
+  .profile-picture-side { left: 5%; max-width: 45%; bottom: 3%; }
+  .Text-Diego-Del-Razo-side { right: 5%; max-width: 40%; bottom: 3%; }
+  .Logo-RHY-top { top: 2%; max-width: 3.5%; }
+  .About-side { right: 5%; max-width: 50%; bottom: 3%; }
+  .Text-Personal-information-side { left: 5%; max-width: 35%; top: 5%; }
+  .Profile-Picture-side { left: 5%; max-width: 35%; bottom: 10%; }
+  .Personal-Schedule-top { left: 10%; max-width: 4%; bottom: 3%; }
+  .Text-CV { right: 5%; max-width: 35%; top: 5%; }
+  .img-CV { max-width: 130%; max-height: 130%; bottom: -20%; }
+  .contact-info { max-width: 70%; top: 30%; }
+  .center-img { max-width: 50%; }
+  .navbar a { font-size: 12px; }
+}
